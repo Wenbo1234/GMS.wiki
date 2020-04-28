@@ -1,5 +1,5 @@
 
-[    6.571347] init: init first stage started!
+[    6.571347] init: init first stage started!__
 [    6.579261] init: Using Android DT directory /proc/device-tree/firmware/android/
 [    6.592279] init: [libfs_mgr]fs_mgr_read_fstab_default(): failed to find device default fstab
 [    6.748917] init: [libfs_mgr]Returning avb_handle with status: 0
