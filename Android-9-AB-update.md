@@ -1,6 +1,7 @@
 
 [    6.571347] init: init first stage started!__
-[    6.579261] init: Using Android DT directory /proc/device-tree/firmware/android/
+
+[    6.579261] init: Using Android DT directory /proc/ device-tree/firmware/android/
 [    6.592279] init: [libfs_mgr]fs_mgr_read_fstab_default(): failed to find device default fstab
 [    6.748917] init: [libfs_mgr]Returning avb_handle with status: 0
 [    6.756699] init: [libfs_mgr]Loading verity table: '1 /dev/block/platform/soc0/soc/2100000.aips-bus/219c000.usdhc/by-name/vendor_a /dev/block/platform/soc0/soc/2100000.aips-bus/219c000.usdhc/by-name/vendor_a 4096 4096 28199 28199 sha1 621636b8e1118765a4370f00d781e66d05fd8592 0c5e37d1d76972f5e7e5a771d0d329adec0b6669 10 use_fec_from_device /dev/block/platform/soc0/soc/2100000.aips-bus/219c000.usdhc/by-name/vendor_a fec_roots 2 fec_blocks 28423 fec_start 28423 restart_on_corruption ignore_zero_blocks'
